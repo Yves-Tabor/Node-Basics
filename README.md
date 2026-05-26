@@ -32,7 +32,8 @@
     
     ### Initialize Node.js Project :
     
-    npm init -y
+    => npm init -y
+  
     
     Creates:
     
@@ -83,6 +84,7 @@
     
     - `req` → incoming request
     - `res` → outgoing response
+      
 - Coding in Node
     
     lodash methods:
